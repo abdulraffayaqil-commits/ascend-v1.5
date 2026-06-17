@@ -1,0 +1,6 @@
+{
+  "name": "ascend",
+  "description": "Level up in real life. Track stats, missions, and ascend the ranks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
